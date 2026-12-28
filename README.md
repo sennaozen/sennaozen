@@ -8,17 +8,18 @@ I enjoy working across different areas of software development, from web applica
 
 ## 💻 Technologies & Tools
 
-- **Languages:** C#, Python, Java, JavaScript
+- **Languages:** C#, Python, JavaScript
 - **Web & Backend:** ASP.NET Core MVC, HTML, CSS
 - **Databases:** PostgreSQL
 - **Tools:** Git, GitHub, Unity
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-- **[Akilli-Kampus-Bildirim](https://github.com/sennaozen/Akilli-Kampus-Bildirim)** — A smart campus notification system built with ASP.NET Core MVC.
-- **[musterisegmentasyonu](https://github.com/sennaozen/musterisegmentasyonu)** — A customer segmentation project using machine learning and clustering algorithms.
-- **[catrunner](https://github.com/sennaozen/catrunner)** — A 2D game development project created with Unity.
-- **[csharp-projeler](https://github.com/sennaozen/csharp-projeler)** — C# practice projects focused on programming fundamentals and object-oriented programming.
+- **[Smart Campus Notification System](https://github.com/sennaozen/Akilli-Kampus-Bildirim)** — A campus notification web application built with ASP.NET Core MVC.
+- **[Customer Segmentation](https://github.com/sennaozen/musterisegmentasyonu)** — A Python data analysis and machine learning project exploring customer groups through clustering algorithms.
+- **[CatRunner](https://github.com/sennaozen/catrunner)** — A 2D game development project created with Unity.
+- **[C# Practice Projects](https://github.com/sennaozen/csharp-projeler)** — Small applications and exercises focused on C# fundamentals and object-oriented programming.
+- **[JavaScript Basics](https://github.com/sennaozen/java)** — Practice exercises covering variables, scope, and JavaScript fundamentals.
 
 ## 🌱 Currently Learning
 
