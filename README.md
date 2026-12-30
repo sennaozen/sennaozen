@@ -9,12 +9,13 @@ I enjoy working across different areas of software development, from web applica
 ## 💻 Technologies & Tools
 
 - **Languages:** C#, Python, JavaScript
-- **Web & Backend:** ASP.NET Core MVC, HTML, CSS
+- **Web & Backend:** React, ASP.NET Core MVC, HTML, CSS
 - **Databases:** PostgreSQL
 - **Tools:** Git, GitHub, Unity
 
 ## 🚀 Projects
 
+- **[LitScope](https://github.com/sennaozen/litscope)** — A React app for discovering academic papers through OpenAlex, filtering by year and open-access status, and saving a browser-local reading list.
 - **[Smart Campus Notification System](https://github.com/sennaozen/Akilli-Kampus-Bildirim)** — A campus notification web application built with ASP.NET Core MVC.
 - **[Customer Segmentation](https://github.com/sennaozen/musterisegmentasyonu)** — A Python data analysis and machine learning project exploring customer groups through clustering algorithms.
 - **[CatRunner](https://github.com/sennaozen/catrunner)** — A 2D game development project created with Unity.
